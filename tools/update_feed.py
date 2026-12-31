@@ -1,6 +1,7 @@
 """feed.json 갱신: 네이버 블로그 RSS 최신 3개 + (토큰이 있으면) 인스타그램 최신 3개.
-공개 후 GitHub Actions에서 하루 몇 번 실행합니다. 아직 실제 RSS로 시험하지 않았습니다."""
-import json, os, re, sys, urllib.request, xml.etree.ElementTree as ET
+공개 후 GitHub Actions에서 하루 몇 번 실행합니다.
+네이버는 다른 사이트에서 사진을 바로 불러오는 것을 막으므로, 대표 사진은 site/feed/에 저장해 씁니다."""
+import glob, hashlib, html, json, os, re, sys, urllib.request, xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 
 BLOG_RSS = "https://rss.blog.naver.com/cheongah77.xml"
@@ -10,6 +11,23 @@ def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (homepage feed updater)"})
     with urllib.request.urlopen(req, timeout=20) as r:
         return r.read()
+
+IMGDIR = os.path.join(os.path.dirname(OUT) or ".", "feed")
+def save_image(url):
+    """대표 사진을 site/feed/에 저장하고 페이지에서 쓸 경로를 돌려줍니다. 실패하면 빈칸(아이콘 표시)."""
+    name = hashlib.sha256(url.encode()).hexdigest()[:16]
+    have = glob.glob(os.path.join(IMGDIR, name + ".*"))
+    if have: return "feed/" + os.path.basename(have[0])
+    try:
+        data = get(url)
+        ext = ("jpg" if data[:3] == b"\xff\xd8\xff" else "png" if data[:4] == b"\x89PNG" else
+               "gif" if data[:4] == b"GIF8" else "webp" if data[8:12] == b"WEBP" else "")
+        if not ext or len(data) > 2_000_000: return ""
+        os.makedirs(IMGDIR, exist_ok=True)
+        with open(os.path.join(IMGDIR, f"{name}.{ext}"), "wb") as f: f.write(data)
+        return f"feed/{name}.{ext}"
+    except Exception as e:
+        print("사진 실패:", e); return ""
 
 def blog():
     root = ET.fromstring(get(BLOG_RSS))
@@ -23,7 +41,7 @@ def blog():
         desc = it.findtext("description") or ""
         m = re.search(r'<img[^>]+src="(https://[^"]+)"', desc)
         if link.startswith("https://"):
-            items.append({"title": title, "url": link, "date": date, "image": m.group(1) if m else ""})
+            items.append({"title": title, "url": link, "date": date, "image": save_image(html.unescape(m.group(1))) if m else ""})
         if len(items) == 3: break
     return items
 
@@ -56,4 +74,7 @@ if feed["blog"] == old.get("blog") and feed["insta"] == old.get("insta"):
 else:
     feed["updated"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
 json.dump(feed, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+used = {p.get("image") for p in feed["blog"]}
+for f in glob.glob(os.path.join(IMGDIR, "*")):   # 더 이상 쓰지 않는 사진 정리
+    if "feed/" + os.path.basename(f) not in used: os.remove(f)
 print("blog", len(feed["blog"]), "insta", len(feed["insta"]))

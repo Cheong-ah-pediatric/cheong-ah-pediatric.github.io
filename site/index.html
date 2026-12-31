@@ -831,7 +831,7 @@ footer .tbd{color:#8fa1a8;border-color:#8fa1a8}
       for (let i = 0; i < 3; i++) {
         const p = list[i], url = p && safe(p.url);
         if (url) {
-          const img = safe(p.image);
+          const img = /^feed\/[\w.-]+$/.test(p.image || "") ? p.image : safe(p.image);
           out.push(`<a class="post" href="${esc(url)}" target="_blank" rel="noopener"><div class="th">${img ? `<img src="${esc(img)}" alt="" loading="lazy">` : ICON[key]}</div><div class="tx"><b>${esc(p.title)}</b>${p.date ? `<time>${esc(p.date)}</time>` : ""}</div></a>`);
         } else {
           out.push(`<a class="post ph" href="${HOME[key]}" target="_blank" rel="noopener"><div class="th">${ICON[key]}</div><div class="tx"><b>최근 글 보기</b></div></a>`);
