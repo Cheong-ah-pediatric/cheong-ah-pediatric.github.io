@@ -392,6 +392,7 @@ section.alt .item{background:var(--bg)}
 .fhead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:14px}
 .fhead h3 small{font-size:14px;font-weight:500;color:var(--mute);margin-left:4px}
 .fhead a{font-size:15px;font-weight:700;text-decoration:none}
+.fhead h3 a{color:inherit;font:inherit;text-decoration:none}
 .posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .post{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--bg)}
 .post .th{aspect-ratio:1/1;background:var(--skyw);display:grid;place-items:center;overflow:hidden}
@@ -540,7 +541,7 @@ footer .tbd{color:#8fa1a8;border-color:#8fa1a8}
     </div>
     <div class="feeds">
       <div class="feed" data-feed="insta">
-        <div class="fhead"><h3>인스타그램 <small>@cheongahpediatric</small></h3><a href="https://www.instagram.com/cheongahpediatric/" target="_blank" rel="noopener">바로가기</a></div>
+        <div class="fhead"><h3><a href="https://www.instagram.com/cheongahpediatric/">인스타그램 <small>@cheongahpediatric</small></a></h3><a href="https://www.instagram.com/cheongahpediatric/">바로가기</a></div>
         <div class="posts"></div>
       </div>
       <div class="feed" data-feed="blog">
@@ -827,14 +828,14 @@ footer .tbd{color:#8fa1a8;border-color:#8fa1a8}
   const safe = u => /^https:\/\//.test(u || "") ? u : "";
   function render(feed) {
     for (const box of document.querySelectorAll(".feed")) {
-      const key = box.dataset.feed, list = (feed[key] || []).slice(0, 3), out = [];
+      const key = box.dataset.feed, tab = key === "insta" ? "" : ' target="_blank" rel="noopener"', list = (feed[key] || []).slice(0, 3), out = [];
       for (let i = 0; i < 3; i++) {
         const p = list[i], url = p && safe(p.url);
         if (url) {
           const img = /^feed\/[\w.-]+$/.test(p.image || "") ? p.image : safe(p.image);
-          out.push(`<a class="post" href="${esc(url)}" target="_blank" rel="noopener"><div class="th">${img ? `<img src="${esc(img)}" alt="" loading="lazy">` : ICON[key]}</div><div class="tx"><b>${esc(p.title)}</b>${p.date ? `<time>${esc(p.date)}</time>` : ""}</div></a>`);
+          out.push(`<a class="post" href="${esc(url)}"${tab}><div class="th">${img ? `<img src="${esc(img)}" alt="" loading="lazy">` : ICON[key]}</div><div class="tx"><b>${esc(p.title)}</b>${p.date ? `<time>${esc(p.date)}</time>` : ""}</div></a>`);
         } else {
-          out.push(`<a class="post ph" href="${HOME[key]}" target="_blank" rel="noopener"><div class="th">${ICON[key]}</div><div class="tx"><b>최근 글 보기</b></div></a>`);
+          out.push(`<a class="post ph" href="${HOME[key]}"${tab}><div class="th">${ICON[key]}</div><div class="tx"><b>최근 글 보기</b></div></a>`);
         }
       }
       box.querySelector(".posts").innerHTML = out.join("");
