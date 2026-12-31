@@ -2,7 +2,7 @@
 
 공개 주소: **https://cheong-ah-pediatric.github.io/** (GitHub 무료 주소, 도메인 없음)
 
-지금은 샘플 기간이라 `site/index.html`에 검색 막기(noindex) 줄이 들어 있습니다. 내용이 확정되면 그 줄을 지우고 다시 올린 뒤 검색 등록을 합니다.
+2026-12-31 내용이 확정되어 검색 막기(noindex)를 지웠습니다. 남은 일은 아래 검색 등록입니다.
 
 - `site/` : 공개되는 파일 (index.html, 이미지, feed.json, robots.txt, sitemap.xml, .nojekyll)
 - `tools/update_feed.py` : 인스타·블로그 최신 글 3개를 feed.json에 넣는 스크립트
