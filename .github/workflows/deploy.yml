@@ -23,6 +23,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: 블로그·인스타 최신 글 가져오기 (실패해도 이전 글 유지)
+        id: feed
         run: python tools/update_feed.py site/feed.json
         continue-on-error: true
         env:
@@ -38,3 +39,8 @@ jobs:
         with: { path: site }
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: 인스타 연결이 끊기면 알림 (홈페이지는 이미 공개된 뒤)
+        if: steps.feed.outputs.insta_failed == '1'
+        run: |
+          echo "::error::인스타 최신 글을 못 가져왔습니다. IG_TOKEN을 새로 발급해 바꿔 주세요."
+          exit 1
