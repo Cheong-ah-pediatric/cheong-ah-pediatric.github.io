@@ -476,8 +476,88 @@ footer .tbd{color:#8fa1a8;border-color:#8fa1a8}
 @media(max-width:560px){table.price td{font-size:14.5px}}
 :focus-visible{outline:2.5px solid var(--pri);outline-offset:2px;border-radius:6px}
 </style>
+<style>
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:var(--bg);padding:12px}
+.hero{background:var(--skyw)}.hero::before{display:none}.hero .wrap{padding-top:60px;padding-bottom:60px}.hero h1{margin-top:0}
+.hours{border:0;border-radius:16px;box-shadow:none}
+section.band{padding:68px 0}.shead{margin-bottom:26px}
+h1,h2,h3{overflow-wrap:break-word;text-wrap:balance}.btn,nav a{white-space:nowrap}
+.rows{border-top:1px solid var(--line)}.rows>div{display:grid;grid-template-columns:260px minmax(0,1fr);gap:8px 32px;padding:20px 0;border-bottom:1px solid var(--line)}
+.rows h3{margin:0}.rows p{color:var(--mute);font-size:16.5px;max-width:44em}.rows p+p{margin-top:6px}.rows .fine{font-size:14.5px}
+.rows a.more{display:inline-block;margin-top:8px;font-weight:700}
+.give{margin-top:44px}.give h3{margin-bottom:12px;font-size:20px}
+.doc{border:0;border-radius:0;background:none}.doc .art{border-radius:16px}.doc .info{padding:18px 2px 0}
+.doc .room{background:none;padding:0;border-radius:0;font-size:14.5px;margin-bottom:2px}
+.doc details{margin-top:6px}.doc summary{cursor:pointer;color:var(--pri);font-weight:700;font-size:15px;padding:8px 0}
+.way{background:none;border-radius:0;border-top:1px solid var(--line);padding:18px 0 0}.ways{gap:28px;margin-top:32px}
+.pcat,.sample,dl.loc,.map{border-radius:16px}
+@media(max-width:700px){section.band{padding:52px 0}.rows>div{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:380px){.btn{padding:0 16px;font-size:15px}.hours{padding:22px 18px}}
+</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap">
+<style>
+:root{--bg:light-dark(#fdfdfb,#0e1518);--bg2:light-dark(#f3f6f5,#141e22);--ink:light-dark(#17252b,#e9f0f1);--mute:light-dark(#55646a,#a7b5ba);--line:light-dark(#dce3e3,#2a383d);--skyw:light-dark(#eaf4f7,#152429);--pri:light-dark(#0c5269,#93d7eb);--onpri:light-dark(#fdfdfb,#0a1a20)}
+h1,h2,.say{font-family:"Gowun Batang","Noto Serif KR",serif;font-weight:700;letter-spacing:-.045em}.say{font-weight:400}
+h2{font-size:clamp(28px,3.2vw,40px);line-height:1.25}
+h3{font-weight:650;letter-spacing:-.025em}
+.wrap{max-width:1240px;padding:0 32px}
+header{background:color-mix(in srgb,var(--bg) 94%,transparent);border-bottom:0}header .wrap{height:76px}
+nav a{font-weight:450}nav a:hover{background:none;text-decoration:underline;text-underline-offset:6px}
+nav .tel{background:none;color:var(--ink);font-weight:600;padding-right:0}
+.btn{border-radius:10px;font-weight:600;min-height:54px;padding:0 26px}.btn.pri{background:light-dark(#17252b,#e9f0f1);border-color:transparent;color:light-dark(#fdfdfb,#17252b)}
+section.band{padding:120px 0}.shead{margin-bottom:44px;max-width:none}.shead p{max-width:36em}
+.hero{background:none}.hero .wrap{display:grid;padding-top:44px;padding-bottom:96px}
+.hero h1{font-size:clamp(40px,5.4vw,74px);line-height:1.2}
+.hero .lead{font-size:18px;line-height:1.75;margin:26px 0 34px;max-width:24em}
+@media(max-width:900px){.hero .wrap{padding-top:20px;padding-bottom:64px;gap:36px}}
+nav .tel{white-space:nowrap}
+@media(max-width:700px){.btn{padding:0 16px;font-size:16px}.cta{gap:8px}.wrap{padding:0 20px}header .wrap{height:64px}section.band{padding:76px 0}.shead{margin-bottom:28px}}
+
+.home .wrap{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px 56px;align-items:end;padding-top:36px;padding-bottom:88px}
+.home h1{font-size:clamp(42px,6.3vw,86px);line-height:1.16}.home .lead{margin:0 0 26px;max-width:none}
+.rooms{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.rooms figure{margin:0}.rooms img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:16px}
+.rooms figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding-top:14px;font-size:16px;color:var(--mute);line-height:1.4}.rooms figcaption b{font:700 22px/1.3 "Gowun Batang",serif;color:var(--ink);letter-spacing:-.03em}
+@media(max-width:900px){.home .wrap{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:24px;padding-bottom:56px}}
+@media(max-width:700px){.rooms{gap:8px}.rooms img{aspect-ratio:7/10;border-radius:12px}.rooms figure:nth-child(1) img{object-position:50% 50%}.rooms figure:nth-child(2) img{object-position:16% 50%}.rooms figure:nth-child(3) img{object-position:26% 50%}.rooms figcaption{display:block;font-size:13.5px;padding-top:10px}.rooms figcaption b{display:block;font-size:18px}}
+.when{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:52px 0}
+.when .wrap{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(0,4fr);gap:56px}
+.when h2{font-size:32px}.when table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.when td{padding:11px 0;border-bottom:1px solid var(--line)}.when tr:first-child td{padding-top:4px}.when tr:last-child td{border:0}
+.when td:last-child{text-align:right;font-weight:600}.when tr.now td{color:var(--pri);font-weight:700}
+.when .hours{background:none;padding:0;border-radius:0}.when .sub{color:var(--mute);font-size:16px;margin:0}
+@media(max-width:900px){.when .wrap{grid-template-columns:minmax(0,1fr);gap:20px}}
+.say{font-size:clamp(27px,3.5vw,44px);line-height:1.5;max-width:22em;margin:0 0 72px!important}
+#about{background:var(--skyw)}#about .rows{border:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:40px 36px}
+#about .rows>div{display:block;border:0;border-top:1px solid color-mix(in srgb,var(--ink) 30%,transparent);padding:18px 0 0;grid-column:span 2}#about .rows>div:nth-child(n+4){grid-column:span 3}
+#about .rows h3{margin-bottom:8px;font-size:19px}#about .shead{display:none}
+.give{margin-top:72px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:36px}.give .bio{font-size:16px}
+@media(max-width:860px){#about .rows{grid-template-columns:minmax(0,1fr);gap:26px}#about .rows>div:nth-child(n){grid-column:auto}.say{margin-bottom:44px!important}.give{grid-template-columns:minmax(0,1fr);gap:8px;margin-top:48px}}
+.docs{gap:44px}.doc .art{display:none}.doc .info{padding:18px 0 0;border-top:3px solid #90caf9}.doc:nth-child(2) .info{border-color:#f58a80}.doc:nth-child(3) .info{border-color:#b9e07a}
+.doc h3{font:700 26px/1.3 "Gowun Batang",serif}.doc h3 small{font:500 16px/1 "Pretendard Variable",Pretendard,sans-serif}.doc .room{color:var(--mute);font-weight:500}.doc .role{display:none}.bio{font-size:16px}
+.feature{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px;align-items:center;margin-bottom:96px}.feature.r{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.feature h3{font:700 clamp(25px,2.4vw,31px)/1.35 "Gowun Batang",serif;letter-spacing:-.04em;margin-bottom:16px}.feature h3+p,.feature p{color:var(--mute);font-size:17px}.feature p+p{margin-top:12px}.feature h3:not(:first-child){margin-top:40px}
+.feature .fine{font-size:14.5px}.feature .more{font-weight:650;color:var(--ink);text-underline-offset:6px}
+.sample{margin:0;padding:0;border:0;background:none}.sbox{border-radius:14px}.sample figcaption{margin:14px 0 0;display:block;font-size:15px;color:var(--mute)}.sample .fine{margin-top:4px}
+.curve{border-radius:14px;background:#12303b;overflow:hidden;display:block;width:100%;height:auto}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px;border-top:1px solid var(--line);padding-top:32px}.trio h3{margin-bottom:8px;font-size:19px}.trio p{color:var(--mute);font-size:16.5px}
+@media(max-width:860px){.feature,.feature.r{grid-template-columns:minmax(0,1fr);gap:28px;margin-bottom:64px}.feature.r>:first-child{order:2}.trio{grid-template-columns:minmax(0,1fr);gap:26px}}
+#clinic,#prices{background:var(--bg)}#visit{background:var(--bg2)}
+.feeds{gap:56px}.posts{gap:16px}.post{border:0;background:none;border-radius:0}.post .th{border-radius:12px;background:var(--bg2)}.post .tx{padding:12px 0 0;font-size:15px}.fhead a{font-weight:500}.fhead h3{font-size:19px}
+.sbox{overflow:visible}.sbox img{border-radius:14px}.sbox .tag{top:10px;right:auto;left:36%}
+#clinic{padding-top:20px}.when td{border-top:0}
+.vgrid{gap:56px}.doc h3{margin:2px 0 12px}
+#prices .wrap{max-width:1240px!important;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:56px;align-items:start}#prices .shead{grid-row:1/span 9;margin:0}#prices .wrap>:not(.shead){grid-column:2}
+#faq{background:var(--bg2)}#faq .wrap{max-width:1240px;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:56px;align-items:start}
+@media(max-width:860px){#prices .wrap,#faq .wrap{grid-template-columns:minmax(0,1fr)}#prices .shead,#faq .shead{grid-row:auto;margin-bottom:28px}#prices .wrap>:not(.shead){grid-column:1}.vgrid{gap:24px}}
+@media(max-width:700px){.posts,.posts[data-feed]{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:10px}.post .th{aspect-ratio:1/1}.post .tx{font-size:14px}}
+.pcat{border:0;border-top:1px solid var(--line);border-radius:0;margin:0;padding:0;background:none}.pcat summary{padding:22px 0;font-size:18px;font-weight:600}
+dl.loc{background:none!important;padding:0}.map{border:0}.way{padding-top:18px}
+.faq details:first-child{border-top:1px solid var(--line)}.faq summary{font-weight:600}
+</style>
 </head>
 <body>
+<a class="skip" href="#hours">본문으로 바로 가기</a>
 
 <header>
   <div class="wrap">
@@ -497,34 +577,26 @@ footer .tbd{color:#8fa1a8;border-color:#8fa1a8}
 
 <main id="top">
 
-<section class="hero">
+<section class="hero home">
   <div class="wrap">
-    <div>
-      <span class="was">천안 불당동 청아소아청소년과</span>
-      <h1>가족의 마음으로<br>진료합니다.</h1>
-      <p class="lead">소아청소년과 전문의 세 명이 우리 아이를 꼼꼼히 진찰하고, 친절히 설명드립니다.</p>
+    <h1>가족의 마음으로<br>진료합니다.</h1>
+    <div><p class="lead">천안 불당동 청아소아청소년과입니다. 소아청소년과 전문의 세 명이 우리 아이를 꼼꼼히 진찰하고, 친절히 설명드립니다.</p>
       <div class="cta">
-        <a class="btn pri" href="#hours">진료시간 · 예약</a>
+        <a class="btn pri" href="#hours">진료시간과 예약</a>
         <a class="btn" href="tel:0414177579">전화 041-417-7579</a>
-      </div>
-      <div class="facts3">
-        <div><b>3명</b>소아청소년과 전문의</div>
-        <div><b>08:00</b>평일 진료 시작</div>
-        <div><b>토 · 공휴일</b>오전 진료</div>
-      </div>
-    </div>
-    <aside class="hours" id="hours" aria-labelledby="hh">
-      <h3 id="hh">진료시간</h3>
-      <table>
+      </div></div>
+    <div class="rooms"><figure><img src="doc-choi.jpg" alt="하늘방 최재혁 대표원장 그림" width="720" height="720"><figcaption><b>하늘방</b>최재혁 대표원장</figcaption></figure><figure><img src="doc-cheon.jpg" alt="햇님방 천상우 대표원장 그림" width="720" height="720"><figcaption><b>햇님방</b>천상우 대표원장</figcaption></figure><figure><img src="doc-lee.jpg" alt="새싹방 이선진 원장 그림" width="720" height="720"><figcaption><b>새싹방</b>이선진 원장</figcaption></figure></div>
+  </div>
+</section>
+
+<section class="when" id="hours" aria-labelledby="hh">
+  <div class="wrap"><h2 id="hh">진료시간</h2><div class="hours"><table>
         <tr data-d="1,2,3,4,5"><td>평일 오전</td><td>08:00 – 12:30</td></tr>
         <tr data-d="1,2,3,4,5"><td>점심시간</td><td>12:30 – 14:00</td></tr>
         <tr data-d="1,2,3,4,5"><td>평일 오후</td><td>14:00 – 18:00</td></tr>
-        <tr data-d="6"><td>토요일 · 공휴일</td><td>08:00 – 13:00</td></tr>
+        <tr data-d="6"><td>토요일·공휴일</td><td>08:00 – 13:00</td></tr>
         <tr data-d="0"><td>일요일</td><td>휴진</td></tr>
-      </table>
-      <p class="sub">예약은 똑닥 앱에서 ‘청아소아청소년과’를 검색해 주세요. 똑닥 예약은 진료 전날 밤 9시에 열리고, 현장접수는 오전 7시 30분부터 받습니다. 토요일은 원장마다 휴진일과 현장접수 여부가 달라 달마다 따로 안내합니다.</p>
-    </aside>
-  </div>
+      </table></div><p class="sub">예약은 똑닥 앱에서 ‘청아소아청소년과’를 검색해 주세요. 똑닥 예약은 진료 전날 밤 9시에 열리고, 현장접수는 오전 7시 30분부터 받습니다. 토요일은 원장마다 휴진일과 현장접수 여부가 달라 달마다 따로 안내합니다.</p></div>
 </section>
 
 
@@ -539,9 +611,8 @@ footer .tbd{color:#8fa1a8;border-color:#8fa1a8}
 <section class="band" id="news" aria-labelledby="news-h">
   <div class="wrap">
     <div class="shead">
-      <p class="label">최근 소식 · 공지</p>
-      <h2 id="news-h">진료실 밖에서도 필요한 건강 정보를 전합니다.</h2>
-      <p>청아에서 진료한 감염병 현황과 계절별 유행 질환, 예방접종, 알레르기, 성장에 관한 정보를 전해드립니다.</p>
+      <h2 id="news-h">최근 소식</h2>
+      <p>진료 일정과 우리 병원에서 본 유행 질환 소식을 올립니다.</p>
     </div>
     <div class="feeds">
       <div class="feed" data-feed="insta">
@@ -564,50 +635,46 @@ footer .tbd{color:#8fa1a8;border-color:#8fa1a8}
 <section class="band alt" id="about" aria-labelledby="about-h">
   <div class="wrap">
     <div class="shead">
-      <p class="label">우리 병원은요</p>
-      <h2 id="about-h">진찰은 자세히, 설명은 쉽게.</h2>
-      <p>아이가 왜 아픈지, 어떤 치료가 필요한지 궁금하실 겁니다. 아이의 상태를 살피는 것부터 보호자에게 설명하는 것까지가 진료라고 생각합니다.</p>
+      <h2 id="about-h">이렇게 진료합니다</h2>
     </div>
-    <div class="care pts">
-      <div class="item"><span class="n">01</span><h3>꼼꼼한 진찰</h3><p>같은 증상이라도 아이마다 원인과 상태는 다를 수 있습니다. 진찰을 통해 지금 아이에게 어떤 진료가 필요한지 판단합니다.</p></div>
-      <div class="item"><span class="n">02</span><h3>따뜻한 응대</h3><p>아이가 병원을 어려워하고 보호자도 걱정이 많을 수 있습니다. 궁금한 점이나 불편한 점은 편하게 말씀해 주세요.</p></div>
-      <div class="item"><span class="n">03</span><h3>자세한 설명</h3><p>왜 아픈지, 어떤 약을 쓰는지, 앞으로 어떤 경과를 보일 수 있는지 설명합니다. 다시 진료가 필요한 증상도 함께 알려드립니다.</p></div>
-      <div class="item"><span class="n">04</span><h3>꼭 필요한 검사와 처방</h3><p>검사와 처방의 기준은 아이의 상태입니다. 필요한 이유를 설명하고 치료 방향을 정합니다.</p></div>
-      <div class="item"><span class="n">05</span><h3>넓고 쾌적한 공간</h3><p>2026년 3월 확장 이전하면서 예방접종·신생아 대기실과 1인·2인 수액실을 따로 마련했습니다. 건물 지하 1층에서 2시간 무료 주차가 가능합니다.</p></div>
+    <p class="say">아이의 상태를 살피는 것부터 보호자에게 설명하는 것까지가 진료라고 생각합니다.</p>
+    <div class="rows">
+<div><h3>꼼꼼한 진찰</h3><div><p>같은 증상이라도 아이마다 원인과 상태는 다를 수 있습니다. 진찰을 통해 지금 아이에게 어떤 진료가 필요한지 판단합니다.</p></div></div>
+<div><h3>따뜻한 응대</h3><div><p>아이가 병원을 어려워하고 보호자도 걱정이 많을 수 있습니다. 궁금한 점이나 불편한 점은 편하게 말씀해 주세요.</p></div></div>
+<div><h3>자세한 설명</h3><div><p>왜 아픈지, 어떤 약을 쓰는지, 앞으로 어떤 경과를 보일 수 있는지 설명합니다. 다시 진료가 필요한 증상도 함께 알려드립니다.</p></div></div>
+<div><h3>꼭 필요한 검사와 처방</h3><div><p>검사와 처방의 기준은 아이의 상태입니다. 필요한 이유를 설명하고 치료 방향을 정합니다.</p></div></div>
+<div><h3>넓고 쾌적한 공간</h3><div><p>2026년 3월 확장 이전하면서 예방접종·신생아 대기실과 1인·2인 수액실을 따로 마련했습니다. 건물 지하 1층에서 2시간 무료 주차가 가능합니다.</p></div></div>
     </div>
-    <div class="care one" id="network" style="margin-top:28px">
-      <div class="item"><h3>후원 · 나눔</h3><ul class="bio cols">
+    <div class="give" id="network"><h3>후원과 나눔</h3><ul class="bio cols">
         <li>유니세프 UNICEF CREW</li>
         <li>초록우산 나눔병원 ‘어린이를 돕는 병원’</li>
         <li>(사)미래를여는아이들 지역 아이들 후원</li>
         <li>대한적십자사 ‘씀씀이가 바른의원’ 캠페인 · 위기가정 후원</li>
         <li>천안시의사회 봉사와 나눔 활동</li></ul></div>
-    </div>
   </div>
 </section>
 
 <section class="band" id="doctors" aria-labelledby="doc-h">
   <div class="wrap">
     <div class="shead">
-      <p class="label">의료진 소개</p>
-      <h2 id="doc-h">세 명의 소아청소년과 전문의가 진료합니다.</h2>
+      <h2 id="doc-h">의료진</h2>
       <p>10년 이상 진료 경력을 가진 소아청소년과 전문의가 아이의 질환과 성장 과정을 살핍니다.</p>
     </div>
     <div class="docs">
       <article class="doc">
         <div class="art" style="background:#bfe1fb"><img src="doc-choi.jpg" alt="최재혁 원장 일러스트" width="720" height="720" loading="lazy"></div>
         <div class="info"><p class="room">하늘방</p><h3>최재혁 <small>대표원장</small></h3><p class="role">소아청소년과 전문의</p>
-        <ul class="bio"><li>순천향대학교 의과대학 졸업</li><li>단국대학교 소아청소년과 전공의 수료</li><li>소아청소년과 전문의</li><li>제주특별자치도 보건소 공중보건의</li><li>제주특별자치도 도지사 상 표창</li><li>(전) 두정이진병원 원장</li><li>대한주산기학회 회원</li><li>대한신생아학회 회원</li><li>대한소아알레르기호흡기학회 정회원</li><li>대한소아소화기영양학회 정회원</li><li>대한아토피피부염연구회 회원</li><li>(현) 순천향대학교 천안병원 소아청소년과 외래교수</li><li>(현) 단국대학교병원 소아청소년과 외래교수</li><li>(전) 최재혁소아청소년과의원 원장</li></ul></div>
+        <ul class="bio"><li>(현) 순천향대학교 천안병원 소아청소년과 외래교수</li><li>(현) 단국대학교병원 소아청소년과 외래교수</li><li>순천향대학교 의과대학 졸업</li><li>단국대학교 소아청소년과 전공의 수료</li></ul><details><summary>경력과 학회 활동 더 보기</summary><ul class="bio"><li>제주특별자치도 보건소 공중보건의</li><li>제주특별자치도 도지사 상 표창</li><li>(전) 두정이진병원 원장</li><li>대한주산기학회 회원</li><li>대한신생아학회 회원</li><li>대한소아알레르기호흡기학회 정회원</li><li>대한소아소화기영양학회 정회원</li><li>대한아토피피부염연구회 회원</li><li>(전) 최재혁소아청소년과의원 원장</li></ul></details></div>
       </article>
       <article class="doc">
         <div class="art" style="background:#fcc0b7"><img src="doc-cheon.jpg" alt="천상우 원장 일러스트" width="720" height="720" loading="lazy"></div>
         <div class="info"><p class="room">햇님방</p><h3>천상우 <small>대표원장</small></h3><p class="role">소아청소년과 전문의</p>
-        <ul class="bio"><li>단국대학교 의과대학 졸업</li><li>단국대학교 소아청소년과 전공의 수료</li><li>소아청소년과 전문의</li><li>충청남도 청양군 보건의료원 공중보건의</li><li>신생아소생술 workshop 이수</li><li>한국의료초음파연수원 RDCS Adult Echocardiography course 수료</li><li>대한소아알레르기호흡기학회 정회원</li><li>대한소아소화기영양학회 정회원</li><li>대한소아응급의학회 정회원</li><li>(현) 단국대학교병원 소아청소년과 외래교수</li><li>(전) 최재혁소아청소년과의원 원장</li></ul></div>
+        <ul class="bio"><li>(현) 단국대학교병원 소아청소년과 외래교수</li><li>단국대학교 의과대학 졸업</li><li>단국대학교 소아청소년과 전공의 수료</li></ul><details><summary>경력과 학회 활동 더 보기</summary><ul class="bio"><li>충청남도 청양군 보건의료원 공중보건의</li><li>신생아소생술 workshop 이수</li><li>한국의료초음파연수원 RDCS Adult Echocardiography course 수료</li><li>대한소아알레르기호흡기학회 정회원</li><li>대한소아소화기영양학회 정회원</li><li>대한소아응급의학회 정회원</li><li>(전) 최재혁소아청소년과의원 원장</li></ul></details></div>
       </article>
       <article class="doc">
         <div class="art" style="background:#f2f9cf"><img src="doc-lee.jpg" alt="이선진 원장 일러스트" width="720" height="720" loading="lazy"></div>
         <div class="info"><p class="room">새싹방</p><h3>이선진 <small>원장</small></h3><p class="role">소아청소년과 전문의</p>
-        <ul class="bio"><li>제주대학교 의학전문대학원 졸업</li><li>전북대학교 의과대학원 박사 졸업</li><li>전북대학교 소아청소년과 전공의 수료</li><li>소아청소년과 전문의</li><li>대한소아심장학회 정회원</li><li>대한소아소화기영양학회 정회원</li><li>대한소아알레르기호흡기학회 정회원</li><li>(전) 우리들소아청소년과의원 원장</li></ul></div>
+        <ul class="bio"><li>제주대학교 의학전문대학원 졸업</li><li>전북대학교 의과대학원 박사 졸업</li><li>전북대학교 소아청소년과 전공의 수료</li></ul><details><summary>경력과 학회 활동 더 보기</summary><ul class="bio"><li>대한소아심장학회 정회원</li><li>대한소아소화기영양학회 정회원</li><li>대한소아알레르기호흡기학회 정회원</li><li>(전) 우리들소아청소년과의원 원장</li></ul></details></div>
       </article>
     </div>
   </div>
@@ -616,30 +683,23 @@ footer .tbd{color:#8fa1a8;border-color:#8fa1a8}
 <section class="band alt" id="clinic" aria-labelledby="clinic-h">
   <div class="wrap">
     <div class="shead">
-      <p class="label">주요 진료 분야</p>
-      <h2 id="clinic-h">오늘의 질환부터 아이의 성장까지.</h2>
+      <h2 id="clinic-h">진료 분야</h2>
     </div>
-    <div class="care pts">
-      <div class="item"><h3>소아청소년과 일반진료</h3><p>열, 기침, 콧물, 복통, 설사 등 아이에게 흔히 나타나는 증상을 진료합니다. 진찰을 바탕으로 원인을 평가하고 필요한 검사와 치료를 결정합니다.</p></div>
-      <div class="item"><h3>알레르기·호흡기 클리닉</h3><p>반복되는 콧물과 코막힘, 오래가는 기침, 아토피 피부염과 소아천식을 진료합니다.</p><p>자체 제작 프로그램으로 알레르기 검사 결과와 항원별 변화를 정리하고, 진료실에서 원장이 직접 설명합니다.</p></div>
-      <div class="item"><h3>알레르기 면역치료</h3><p>집먼지진드기 알레르기에 대한 설하면역치료를 시행하며, 지금까지 500례 이상의 진료 경험을 쌓았습니다.</p><p>아이의 증상과 검사 결과를 바탕으로 면역치료가 적합한지 판단하고 치료 과정을 정기적으로 살핍니다.</p><p>3~5년간 꾸준히 치료하기를 권장합니다. 사용하는 약의 종류와 가격은 비급여 항목 안내에서 보실 수 있습니다.</p><p class="fine">숫자는 우리 병원의 진료 건수이며 개별 치료 결과를 보장하지 않습니다.</p></div>
-      <div class="item"><h3>성장·성조숙증 클리닉</h3><p>키가 작다고, 사춘기가 빠르다고 모두 치료가 필요한 것은 아닙니다.</p><p>골연령 X-ray를 원장이 직접 판독하고 성장 속도와 사춘기 진행 상태를 함께 평가해 치료의 필요성과 시기를 판단합니다.</p></div>
-      <div class="item"><h3>영유아건강검진</h3><p>영유아건강검진은 예약제로 진행합니다. 예약은 검진일 일주일 전 저녁 9시에 열립니다. 자세한 내용과 검진 일정 변경은 인스타그램과 블로그 공지로 안내합니다.</p></div>
-      <div class="item"><h3>수액 치료</h3><p>장염, 탈수 등으로 수액 치료가 필요한 경우 아이의 상태에 따라 치료를 시행합니다. 수액실은 1인실과 2인실로 운영합니다.</p></div>
-    </div>
-    <figure class="sample">
-      <figcaption><b>알레르기 검사 결과 안내문</b><span>진료 중에 이 안내문을 보며 항원별 등급과 검사 추이를 설명합니다.</span></figcaption>
+    <div class="feature"><figure class="sample">
+      
       <div class="sbox"><span class="tag">예시</span><img src="allergy-report-sample.jpg" alt="청아소아청소년과 알레르기 검사 결과 안내문 예시. 양성 항원의 등급과 악화 상황, 교차반응 항원, 관리 방법, 7회 검사 추이 표가 담겨 있습니다." width="1405" height="1232" loading="lazy"></div>
+      <figcaption>알레르기 검사 결과 안내문. 진료 중에 이 안내문을 보며 항원별 등급과 검사 추이를 설명합니다.</figcaption>
       <p class="fine">실제 안내문 양식입니다. 이름과 등록번호는 가상 정보로 바꿨습니다.</p>
-    </figure>
+    </figure><div><h3>알레르기·호흡기 클리닉</h3><p>반복되는 콧물과 코막힘, 오래가는 기침, 아토피 피부염과 소아천식을 진료합니다.</p><p>자체 제작 프로그램으로 알레르기 검사 결과와 항원별 변화를 정리하고, 진료실에서 원장이 직접 설명합니다.</p><h3>알레르기 면역치료</h3><p>집먼지진드기 알레르기에 대한 설하면역치료를 시행하며, 지금까지 500례 이상의 진료 경험을 쌓았습니다.</p><p>아이의 증상과 검사 결과를 바탕으로 면역치료가 적합한지 판단하고 치료 과정을 정기적으로 살핍니다.</p><p>3~5년간 꾸준히 치료하기를 권장합니다. 사용하는 약의 종류와 가격은 비급여 항목 안내에서 보실 수 있습니다.</p><p class="fine">숫자는 우리 병원의 진료 건수이며 개별 치료 결과를 보장하지 않습니다.</p></div></div>
+    <div class="feature r"><div><h3>성장·성조숙증 클리닉</h3><p>키가 작다고, 사춘기가 빠르다고 모두 치료가 필요한 것은 아닙니다.</p><p>골연령 X-ray를 원장이 직접 판독하고 성장 속도와 사춘기 진행 상태를 함께 평가해 치료의 필요성과 시기를 판단합니다. 성조숙증 호르몬 자극검사도 합니다.</p><p><a class="more" href="growth/">진료 순서와 비용 보기</a></p></div><svg class="curve" viewBox="0 0 700 440" role="img" aria-label="성장곡선 위에 아이의 키를 표시한 그림"><polyline points="0.0,419.9 11.7,416.7 23.3,413.4 35.0,410.2 46.7,406.9 58.3,403.6 70.0,400.4 81.7,397.1 93.3,393.9 105.0,390.6 116.7,387.3 128.3,384.1 140.0,380.8 151.7,377.5 163.3,374.2 175.0,370.9 186.7,367.6 198.3,364.3 210.0,360.9 221.7,357.5 233.3,354.1 245.0,350.7 256.7,347.2 268.3,343.6 280.0,340.0 291.7,336.3 303.3,332.5 315.0,328.5 326.7,324.5 338.3,320.2 350.0,315.7 361.7,311.1 373.3,306.2 385.0,301.1 396.7,295.8 408.3,290.3 420.0,284.7 431.7,279.0 443.3,273.3 455.0,267.6 466.7,262.1 478.3,256.7 490.0,251.5 501.7,246.5 513.3,241.8 525.0,237.2 536.7,232.9 548.3,228.7 560.0,224.7 571.7,220.9 583.3,217.1 595.0,213.5 606.7,209.9 618.3,206.4 630.0,202.9 641.7,199.5 653.3,196.1 665.0,192.7 676.7,189.4 688.3,186.1 700.0,182.8" fill="none" stroke="rgba(255,255,255,.34)" stroke-width="1.4" stroke-linecap="round"/><polyline points="0.0,408.1 11.7,404.5 23.3,400.9 35.0,397.3 46.7,393.6 58.3,390.0 70.0,386.4 81.7,382.7 93.3,379.1 105.0,375.5 116.7,371.8 128.3,368.2 140.0,364.5 151.7,360.9 163.3,357.2 175.0,353.6 186.7,349.9 198.3,346.2 210.0,342.5 221.7,338.7 233.3,334.9 245.0,331.1 256.7,327.3 268.3,323.3 280.0,319.3 291.7,315.3 303.3,311.1 315.0,306.7 326.7,302.3 338.3,297.6 350.0,292.8 361.7,287.8 373.3,282.5 385.0,277.1 396.7,271.4 408.3,265.5 420.0,259.5 431.7,253.5 443.3,247.4 455.0,241.4 466.7,235.4 478.3,229.7 490.0,224.1 501.7,218.8 513.3,213.7 525.0,208.8 536.7,204.1 548.3,199.5 560.0,195.1 571.7,190.9 583.3,186.8 595.0,182.8 606.7,178.8 618.3,174.9 630.0,171.1 641.7,167.3 653.3,163.5 665.0,159.8 676.7,156.1 688.3,152.4 700.0,148.7" fill="none" stroke="rgba(255,255,255,.34)" stroke-width="1.4" stroke-linecap="round"/><polyline points="0.0,396.3 11.7,392.3 23.3,388.4 35.0,384.4 46.7,380.4 58.3,376.4 70.0,372.4 81.7,368.4 93.3,364.4 105.0,360.3 116.7,356.3 128.3,352.3 140.0,348.3 151.7,344.3 163.3,340.3 175.0,336.2 186.7,332.2 198.3,328.1 210.0,324.0 221.7,319.9 233.3,315.7 245.0,311.5 256.7,307.3 268.3,303.0 280.0,298.6 291.7,294.2 303.3,289.6 315.0,284.9 326.7,280.1 338.3,275.1 350.0,269.9 361.7,264.5 373.3,258.9 385.0,253.0 396.7,247.0 408.3,240.8 420.0,234.4 431.7,228.0 443.3,221.5 455.0,215.1 466.7,208.8 478.3,202.7 490.0,196.8 501.7,191.1 513.3,185.6 525.0,180.3 536.7,175.2 548.3,170.3 560.0,165.6 571.7,160.9 583.3,156.5 595.0,152.1 606.7,147.7 618.3,143.5 630.0,139.3 641.7,135.1 653.3,131.0 665.0,126.9 676.7,122.8 688.3,118.7 700.0,114.7" fill="none" stroke="rgba(255,255,255,.34)" stroke-width="1.4" stroke-linecap="round"/><polyline points="0.0,384.6 11.7,380.2 23.3,375.8 35.0,371.5 46.7,367.1 58.3,362.7 70.0,358.3 81.7,354.0 93.3,349.6 105.0,345.2 116.7,340.8 128.3,336.5 140.0,332.1 151.7,327.7 163.3,323.3 175.0,318.9 186.7,314.4 198.3,310.0 210.0,305.5 221.7,301.0 233.3,296.5 245.0,292.0 256.7,287.4 268.3,282.7 280.0,278.0 291.7,273.1 303.3,268.2 315.0,263.1 326.7,257.9 338.3,252.6 350.0,247.0 361.7,241.2 373.3,235.2 385.0,229.0 396.7,222.6 408.3,216.0 420.0,209.3 431.7,202.4 443.3,195.6 455.0,188.8 466.7,182.2 478.3,175.7 490.0,169.4 501.7,163.3 513.3,157.5 525.0,151.8 536.7,146.3 548.3,141.1 560.0,136.0 571.7,131.0 583.3,126.1 595.0,121.3 606.7,116.7 618.3,112.0 630.0,107.4 641.7,102.9 653.3,98.4 665.0,93.9 676.7,89.5 688.3,85.1 700.0,80.6" fill="none" stroke="#90d7ec" stroke-width="4" stroke-linecap="round"/><circle cx="163.3" cy="323.3" r="7" fill="#12303b" stroke="#90d7ec" stroke-width="3.5"/><circle cx="303.3" cy="268.2" r="7" fill="#12303b" stroke="#90d7ec" stroke-width="3.5"/><circle cx="443.3" cy="195.6" r="7" fill="#12303b" stroke="#90d7ec" stroke-width="3.5"/><circle cx="583.3" cy="126.1" r="7" fill="#12303b" stroke="#90d7ec" stroke-width="3.5"/><polyline points="0.0,372.8 11.7,368.0 23.3,363.3 35.0,358.6 46.7,353.8 58.3,349.1 70.0,344.3 81.7,339.6 93.3,334.8 105.0,330.1 116.7,325.4 128.3,320.6 140.0,315.8 151.7,311.1 163.3,306.3 175.0,301.5 186.7,296.7 198.3,291.9 210.0,287.1 221.7,282.2 233.3,277.3 245.0,272.4 256.7,267.4 268.3,262.4 280.0,257.3 291.7,252.1 303.3,246.8 315.0,241.3 326.7,235.8 338.3,230.0 350.0,224.1 361.7,217.9 373.3,211.6 385.0,205.0 396.7,198.2 408.3,191.2 420.0,184.1 431.7,176.9 443.3,169.7 455.0,162.6 466.7,155.6 478.3,148.7 490.0,142.0 501.7,135.6 513.3,129.3 525.0,123.3 536.7,117.5 548.3,111.9 560.0,106.4 571.7,101.0 583.3,95.8 595.0,90.6 606.7,85.6 618.3,80.6 630.0,75.6 641.7,70.7 653.3,65.9 665.0,61.0 676.7,56.2 688.3,51.4 700.0,46.6" fill="none" stroke="rgba(255,255,255,.34)" stroke-width="1.4" stroke-linecap="round"/><polyline points="0.0,361.0 11.7,355.9 23.3,350.8 35.0,345.7 46.7,340.6 58.3,335.4 70.0,330.3 81.7,325.2 93.3,320.1 105.0,315.0 116.7,309.9 128.3,304.7 140.0,299.6 151.7,294.5 163.3,289.3 175.0,284.2 186.7,279.0 198.3,273.8 210.0,268.6 221.7,263.4 233.3,258.1 245.0,252.8 256.7,247.5 268.3,242.1 280.0,236.6 291.7,231.0 303.3,225.3 315.0,219.5 326.7,213.6 338.3,207.5 350.0,201.2 361.7,194.6 373.3,187.9 385.0,180.9 396.7,173.8 408.3,166.4 420.0,159.0 431.7,151.4 443.3,143.9 455.0,136.3 466.7,128.9 478.3,121.7 490.0,114.7 501.7,107.8 513.3,101.2 525.0,94.8 536.7,88.6 548.3,82.6 560.0,76.8 571.7,71.1 583.3,65.4 595.0,59.9 606.7,54.5 618.3,49.1 630.0,43.8 641.7,38.5 653.3,33.3 665.0,28.1 676.7,22.9 688.3,17.7 700.0,12.6" fill="none" stroke="rgba(255,255,255,.34)" stroke-width="1.4" stroke-linecap="round"/><polyline points="0.0,349.2 11.7,343.7 23.3,338.2 35.0,332.8 46.7,327.3 58.3,321.8 70.0,316.3 81.7,310.8 93.3,305.3 105.0,299.9 116.7,294.4 128.3,288.9 140.0,283.4 151.7,277.9 163.3,272.3 175.0,266.8 186.7,261.3 198.3,255.7 210.0,250.1 221.7,244.5 233.3,238.9 245.0,233.2 256.7,227.5 268.3,221.7 280.0,215.9 291.7,209.9 303.3,203.9 315.0,197.7 326.7,191.4 338.3,184.9 350.0,178.2 361.7,171.4 373.3,164.2 385.0,156.9 396.7,149.4 408.3,141.7 420.0,133.8 431.7,125.9 443.3,118.0 455.0,110.1 466.7,102.3 478.3,94.7 490.0,87.3 501.7,80.1 513.3,73.1 525.0,66.4 536.7,59.8 548.3,53.4 560.0,47.2 571.7,41.1 583.3,35.1 595.0,29.2 606.7,23.4 618.3,17.7 630.0,12.0 641.7,6.3 653.3,0.7 665.0,-4.9 676.7,-10.4 688.3,-16.0 700.0,-21.5" fill="none" stroke="rgba(255,255,255,.34)" stroke-width="1.4" stroke-linecap="round"/></svg></div>
+    <div class="trio"><div><h3>소아청소년과 일반진료</h3><p>열, 기침, 콧물, 복통, 설사 등 아이에게 흔히 나타나는 증상을 진료합니다. 진찰을 바탕으로 원인을 평가하고 필요한 검사와 치료를 결정합니다.</p></div><div><h3>영유아건강검진</h3><p>영유아건강검진은 예약제로 진행합니다. 예약은 검진일 일주일 전 저녁 9시에 열립니다. 자세한 내용과 검진 일정 변경은 인스타그램과 블로그 공지로 안내합니다.</p></div><div><h3>수액 치료</h3><p>장염, 탈수 등으로 수액 치료가 필요한 경우 아이의 상태에 따라 치료를 시행합니다. 수액실은 1인실과 2인실로 운영합니다.</p></div></div>
   </div>
 </section>
 
 <section class="band" id="visit" aria-labelledby="visit-h">
   <div class="wrap">
     <div class="shead">
-      <p class="label">오시는 길</p>
-      <h2 id="visit-h">천안시청 맞은편, 한성필하우스 라드니체 1층</h2>
+      <h2 id="visit-h">오시는 길</h2>
     </div>
     <div class="vgrid">
       <div class="map">
@@ -669,11 +729,10 @@ footer .tbd{color:#8fa1a8;border-color:#8fa1a8}
 <section class="band alt" id="prices" aria-labelledby="price-h">
   <div class="wrap" style="max-width:860px">
     <div class="shead">
-      <p class="label">비급여 항목 안내</p>
       <h2 id="price-h">비급여 진료비용</h2>
       <p>건강보험이 적용되지 않는 항목의 가격입니다. 항목을 누르면 펼쳐집니다.</p>
     </div>
-<details class="pcat" open><summary>예방접종 <small>30개 항목</small></summary><p class="pnote">국가예방접종 대상은 무료입니다. 대상 나이를 벗어나거나 국가 지원이 없는 백신의 가격입니다.</p>
+<details class="pcat"><summary>예방접종 <small>30개 항목</small></summary><p class="pnote">국가예방접종 대상은 무료입니다. 대상 나이를 벗어나거나 국가 지원이 없는 백신의 가격입니다.</p>
 <table class="price"><thead><tr><th>항목</th><th>금액</th></tr></thead><tbody>
 <tr><td>BCG 경피용 <span>국가지원 안 됨</span></td><td>70,000원</td></tr>
 <tr><td>B형간염 추가 접종 <span>11세 미만</span></td><td>20,000원</td></tr>
@@ -721,7 +780,7 @@ footer .tbd{color:#8fa1a8;border-color:#8fa1a8}
 <tr><td>루프린디피에스주 11.25mg</td><td>200,000원</td></tr>
 <tr><td>그로트로핀 카트리지 30IU</td><td>165,000원</td></tr>
 </tbody></table></details>
-<details class="pcat"><summary>검사 · 상담 <small>15개 항목</small></summary>
+<details class="pcat"><summary>검사·상담 <small>15개 항목</small></summary>
 <table class="price"><thead><tr><th>항목</th><th>금액</th></tr></thead><tbody>
 <tr><td>골연령 상담 <span>초진</span></td><td>50,000원</td></tr>
 <tr><td>골연령 상담 <span>재진</span></td><td>20,000원</td></tr>
@@ -747,7 +806,7 @@ footer .tbd{color:#8fa1a8;border-color:#8fa1a8}
 <tr><td>라이스정 <span>초기</span></td><td>135,000원</td></tr>
 <tr><td>라이스정 <span>유지</span></td><td>215,000원</td></tr>
 </tbody></table></details>
-<details class="pcat"><summary>보습제 · 피부 외용제 <small>20개 항목</small></summary>
+<details class="pcat"><summary>보습제·피부 외용제 <small>20개 항목</small></summary>
 <table class="price"><thead><tr><th>항목</th><th>금액</th></tr></thead><tbody>
 <tr><td>아토베리어 로션 MD</td><td>55,000원</td></tr>
 <tr><td>아토베리어 크림 MD</td><td>55,000원</td></tr>
@@ -785,11 +844,10 @@ footer .tbd{color:#8fa1a8;border-color:#8fa1a8}
 <section class="band" id="faq" aria-labelledby="faq-h">
   <div class="wrap faq">
     <div class="shead">
-      <p class="label">자주 묻는 질문</p>
-      <h2 id="faq-h">보호자분들이 자주 묻습니다</h2>
+      <h2 id="faq-h">자주 묻는 질문</h2>
     </div>
     <div>
-<details open><summary>어디에 있나요?</summary><p>충남 천안시 서북구 불당23로 73-8 한성필하우스 라드니체 1층 107~111호에 있습니다.</p></details>
+<details><summary>어디에 있나요?</summary><p>충남 천안시 서북구 불당23로 73-8 한성필하우스 라드니체 1층 107~111호에 있습니다.</p></details>
 <details><summary>진료시간은 어떻게 되나요?</summary><p>평일은 오전 8시부터 12시 30분, 오후 2시부터 6시까지 진료합니다. 점심시간은 12시 30분부터 2시까지입니다. 토요일과 공휴일은 오전 8시부터 오후 1시까지 진료합니다.</p></details>
 <details><summary>예약은 어떻게 하나요?</summary><p>똑닥 앱에서 &#x27;청아소아청소년과&#x27;를 검색해 예약합니다. 똑닥 앱 예약은 진료 전날 밤 9시에 열립니다. 현장접수는 오전 7시 30분부터 받습니다. 토요일은 원장마다 휴진일과 현장접수 여부가 달라 달마다 따로 안내합니다.</p></details>
 <details><summary>영유아검진을 받을 수 있나요?</summary><p>네. 영유아건강검진은 예약제로 진행합니다. 예약은 검진일 일주일 전 저녁 9시에 열립니다. 자세한 내용과 검진 일정 변경은 인스타그램과 블로그 공지로 안내합니다.</p></details>
@@ -803,19 +861,12 @@ footer .tbd{color:#8fa1a8;border-color:#8fa1a8}
   </div>
 </section>
 
-<section class="closing" aria-label="마무리">
-  <div class="wrap">
-    <p>아이가 아픈 순간부터 자라나는 과정까지.</p>
-    <p><b>청아소아청소년과가 함께하겠습니다.</b></p>
-  </div>
-</section>
-
 </main>
 
 <footer>
   <div class="wrap">
     <p><b>청아소아청소년과</b></p>
-    <p>충남 천안시 서북구 불당23로 73-8 한성필하우스 라드니체 1층 107~111호 · 전화 041-417-7579</p>
+    <p>충남 천안시 서북구 불당23로 73-8 한성필하우스 라드니체 1층 107~111호, 전화 041-417-7579</p>
     <p>대표원장 최재혁, 천상우</p>
     <p style="margin-top:12px;opacity:.75">이 페이지는 진료 안내를 위한 것입니다. 진단과 치료는 진료를 통해 결정합니다.</p>
   </div>
@@ -823,7 +874,7 @@ footer .tbd{color:#8fa1a8;border-color:#8fa1a8}
 
 <nav class="mbar" aria-label="빠른 연락">
   <a class="btn" href="tel:0414177579">전화하기</a>
-  <a class="btn pri" href="#hours">진료시간 · 예약</a>
+  <a class="btn pri" href="#hours">진료시간과 예약</a>
 </nav>
 
 <script>
